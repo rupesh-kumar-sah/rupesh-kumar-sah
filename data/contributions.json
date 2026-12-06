@@ -1,42 +1,7 @@
 {
   "username": "rupesh-kumar-sah",
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "days": [
-    {
-      "date": "2025-11-30",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-01",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-02",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-03",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-04",
-      "count": 5,
-      "level": 1
-    },
-    {
-      "date": "2025-12-05",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-06",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-12-07",
       "count": 1,
@@ -1559,8 +1524,8 @@
     },
     {
       "date": "2026-10-07",
-      "count": 7,
-      "level": 2
+      "count": 6,
+      "level": 1
     },
     {
       "date": "2026-10-08",
@@ -1856,10 +1821,15 @@
       "date": "2026-12-05",
       "count": 0,
       "level": 0
+    },
+    {
+      "date": "2026-12-06",
+      "count": 0,
+      "level": 0
     }
   ],
   "metrics": {
-    "total": 573,
+    "total": 567,
     "current_streak": 0,
     "longest_streak": 22,
     "best_day": {
